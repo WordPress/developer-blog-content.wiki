@@ -1,1 +1,1 @@
-Monthly meetings take place o every first Thursday of the month in the #core-dev-blog channel 
+Monthly meetings take place on every first Thursday of the month in the [#core-dev-blog Slack channel](https://wordpress.slack.com/archives/C03RL47B3S8) or the [#core-dev-blog room](https://matrix.to/#/#core-dev-blog:community.wordpress.org) in the community matrix 
