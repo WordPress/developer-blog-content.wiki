@@ -1,0 +1,1 @@
+Monthly meetings take place o every first Thursday of the month in the #core-dev-blog channel 
