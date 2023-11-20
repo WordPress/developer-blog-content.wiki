@@ -5,3 +5,5 @@ Writers and reviewers of Developer Blog articles are eligible for Documentation 
 * The badge section of the WordPress Profile will inform if the new contributor needs a badge issued.
 * Every few months, a list of contributors that needs a badge is provided to Docs Team rep  
 
+As per November 2, 2023, the Developer Blog has 38 contributors, of which 22 were new. 
+
