@@ -7,4 +7,4 @@ This has been implemented with using the [GitHub notifier by Jennifer Schelkopf 
 https://github.com/WordPress/developer-blog-content/blob/trunk/.github/workflows/label-notifier.yml
 
 For now there are only two recipients: Birgit Pauli-Haack @bph and Adam Zielinski @adamziel. 
-To add a subscriber, just ping @bph on the WPSlack or submit a PR to the repo. The code for the notifier is [label-notifier.yml](https://github.com/WordPress/developer-blog-content/blob/trunk/.github/workflows/label-notifier.yml) in the `.github/workflows` folder. 
+To add a subscriber, just ping @bph on the WPSlack or submit a PR to the repo. The code for the notifier is located in [label-notifier.yml](https://github.com/WordPress/developer-blog-content/blob/trunk/.github/workflows/label-notifier.yml) in the `.github/workflows` folder. 
