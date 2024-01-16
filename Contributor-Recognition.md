@@ -7,6 +7,6 @@ Writers and reviewers of Developer Blog articles are eligible for Documentation 
 
 As per Jan 4, 2024, the Developer Blog has 39 contributors, of which 23 were new. 
 
-To request new badges, Birgit will send a Slack message to @coffee2code every quarter. 
+Every quarter, Birgit sends a Slack message to Scott Reilly, @coffee2code, on the meta team to request badges for new contributors.  
 
 
