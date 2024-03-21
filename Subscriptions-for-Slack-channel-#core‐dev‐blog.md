@@ -7,7 +7,8 @@ This channel will receive notifications from [WordPress/developer-blog-content](
 ## RSS feed of the Developer Blog
 New blog posts are posted via the RSS feed to the channel. 
 
-![Screenshot of a new post announced in the Slack channel](https://developer.wordpress.org/news/files/2024/01/Screenshot-2024-01-05-at-18.23.41.png)
+![Screenshot-2024-01-05-at-18 23 41](https://github.com/WordPress/developer-blog-content/assets/39980/9a4c90a1-b51e-4eed-8b38-d95dd6e440f0)
+
 
 ```/feed help```
 show you all commands for the RSS app. 
