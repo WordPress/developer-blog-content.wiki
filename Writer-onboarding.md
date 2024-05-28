@@ -7,4 +7,4 @@ _This is a work in progress..._
 - Next to *Display name publicly as*, select the option to display your first and last name
 - Scroll all the way down and click the blue *Update Profile* button
 
-<img src='https://developer.wordpress.org/news/files/2024/05/userprofile.png" alt="User profile on Developer Blog">
+![User profile on Developer Blog](https://developer.wordpress.org/news/files/2024/05/userprofile.png)
