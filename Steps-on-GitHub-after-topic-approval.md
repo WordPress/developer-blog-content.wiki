@@ -12,3 +12,4 @@ The next steps are:
 * Switch back to the Discussion and add a comment to the Discussion to point to the issue. 
 
 Here is a short video on how to do those steps.
+https://youtu.be/PSndkw3_VCs
