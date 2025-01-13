@@ -25,6 +25,17 @@ Often new writers need to be reminded about the No “we” guideline, and the e
 
 Once the draft on Google has been reviewed, it’s time add the writer to the blog and if necessary, to the /wptrainingteam organization to house the examples code. 
 
+## Add Writer to the Developer Blog Site
+
+Add the writer to the blog: 
+You would need to have administrator access to the Blog and know the wp.org username of the writer: 
+
+* Got to [Dashboard > Users > ](https://href.li/?https://developer.wordpress.org/news/wp-admin/users.php)
+* [Add Existing User](https://href.li/?https://developer.wordpress.org/news/wp-admin/user-new.php)
+* Add their username or email
+* Assign the role of Author
+* The new user will get an email to accept the invitation.
+
 ## Display First and Last Name in author link
 - Log into the WP Dev blog and 
 - go to your profile (https://developer.wordpress.org/news/wp-admin/profile.php)
@@ -33,3 +44,8 @@ Once the draft on Google has been reviewed, it’s time add the writer to the bl
 - Scroll all the way down and click the blue *Update Profile* button
 
 ![User profile on Developer Blog](https://developer.wordpress.org/news/files/2024/05/userprofile.png)
+
+## Add a writer to the WP training organization. 
+You would need to have admin rights on the GitHub organization. Currently, that’s @justinleetadlock, @bph and @marybaum for the Developer Blog and @jbossenger and @kaitohm on the Training team.  Once the writer is a member of the organization, they can create a new repo and upload their code. They can also just transfer an existing repo from their account to the organization.
+
+Note: Stress that they create the repo as public. If they set it to private, they need another maintainer to set it to public.
