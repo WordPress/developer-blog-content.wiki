@@ -1,4 +1,29 @@
-_This is a work in progress..._
+## Add writers to GitHub
+All writers are added to the [Developer Blog Contributors team](https://href.li/?https://github.com/orgs/WordPress/teams/developer-blog-contributors).
+
+If they are not part of either teams (Developer Blog or Developer Blog Contributors) add them to the Contributor team.
+Video: How to Add the writer to the [Developer Blog Contributors team](https://github.com/orgs/WordPress/teams/developer-blog-contributors) – (no sound).
+
+
+https://github.com/user-attachments/assets/c5f56f9f-0d07-4052-8d2e-8a79da3617a9
+
+You might see a note next to the GitHub user "Not a member of this organization". 
+![not-a-member-of-org](https://github.com/user-attachments/assets/036200c0-4f8b-40ae-ba50-151c8995335d)
+
+It can happen that you won’t be able to finish the step because the contributor is not part of the WordPress organization. For that, you would need to connect with Jonathan Derosiers or [any other org owner](https://github.com/orgs/WordPress/people?query=role%3Aowner) via DM and ask them to add the writer with their GitHub account to the WordPress organization.
+
+After the writer is part of the Developer Blog Contributors, you can assign issues, and they can label issues, access the project board, to move issues along and check items on a checklist someone else posts.
+
+Once the issue is assigned, you can add a comment to the issue and point the new writer to the following resources: 
+
+[Tips and guidelines for writers](https://href.li/?https://developer.wordpress.org/news/tips-and-guidelines-for-writers/)
+[How to contribute](https://href.li/?https://developer.wordpress.org/news/how-to-contribute/)
+[Notes on creating and formatting a Google Doc #242](https://href.li/?https://github.com/WordPress/developer-blog-content/issues/242)
+![First comment](https://github.com/user-attachments/assets/780d7370-ffbd-4bd4-b2cf-44329943d9dc)
+
+Often new writers need to be reminded about the No “we” guideline, and the external link policy. 
+
+Once the draft on Google has been reviewed, it’s time add the writer to the blog and if necessary, to the /wptrainingteam organization to house the examples code. 
 
 ## Display First and Last Name in author link
 - Log into the WP Dev blog and 
