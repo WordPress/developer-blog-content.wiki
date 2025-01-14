@@ -21,7 +21,7 @@ After the 2nd review you can also share the Pre-and post publishing checklist in
 * close the issue with a comment to link to the published post
 * close the accompanying discussion with the link to the published post.
 
-## Automation. 
+## Automation 
 The checklist will be automatically added to an issue, once it is labeled **"flow-ready to publish"**
 
 ![Screenshot 2025-01-14 at 11 32 13](https://github.com/user-attachments/assets/721eeecb-2ada-4232-af0c-485fe822867b)
