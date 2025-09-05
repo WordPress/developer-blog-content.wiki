@@ -12,4 +12,5 @@ With the right permission, those issues can be converted to discussions.
 
 
 <img width="474" height="371" alt="Screenshot 2025-09-05 at 10 55 48" src="https://github.com/user-attachments/assets/0bd981d4-c35a-4113-8e40-ff3e6156c8b0" />
-__________
+
+That's it. Questions? Ping @bph on WPSlack or post in the #core-dev-blog channel
