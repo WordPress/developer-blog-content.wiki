@@ -8,10 +8,10 @@ With the right permission, those issues can be converted to discussions.
 * Click on the **I understand, convert this issue** button.
 * The issue is now listed under **Discussions** with all comments and closed and locked as issue. 
 
-<img width="280" height="207" alt="Screenshot 2025-09-05 at 10 52 13" src="https://github.com/user-attachments/assets/78766f6b-c452-4b81-b92f-e8276edccd22" />
+<img width="280" height="207" style="border:1px solid gray" alt="Screenshot 2025-09-05 at 10 52 13" src="https://github.com/user-attachments/assets/78766f6b-c452-4b81-b92f-e8276edccd22" />
 
 
-<img width="474" height="371" alt="Screenshot 2025-09-05 at 10 55 48" src="https://github.com/user-attachments/assets/0bd981d4-c35a-4113-8e40-ff3e6156c8b0" />
+<img width="474" height="371" style="border:1px solid gray" alt="Screenshot 2025-09-05 at 10 55 48" src="https://github.com/user-attachments/assets/0bd981d4-c35a-4113-8e40-ff3e6156c8b0" />
 
 ---
 That's it. Questions? Ping @bph on WPSlack or post in the #core-dev-blog channel.
